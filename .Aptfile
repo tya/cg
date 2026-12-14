@@ -38,6 +38,12 @@ sudo apt-get install -y \
   zsh \
   zsh-syntax-highlighting
 
+# Build toolchain (needed by many Rust crates)
+sudo apt-get install -y \
+  build-essential \
+  libssl-dev \
+  pkg-config
+
 # Search tools (used by vim/fzf)
 sudo apt-get install -y \
   fzf \
@@ -69,5 +75,10 @@ sudo apt-get install -y \
 # duckdb (not packaged in apt, install from upstream):
 #   https://duckdb.org/docs/installation/
 
-# pyenv: managed via anyenv (not a standalone apt package), then:
-#   anyenv install pyenv
+# pyenv / goenv: managed via anyenv (not standalone apt packages), then:
+#   anyenv install pyenv goenv
+
+# rustup (apt only has it on Debian 13 / Ubuntu 24.04+, install from upstream):
+#   curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --no-modify-path
+#   rustup component add rust-analyzer
+#   cargo install --locked bacon cargo-nextest sccache
