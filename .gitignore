@@ -1,8 +1,13 @@
 .ssh/github
-.ssh/id_ed25529
+.ssh/id_ed25519
 .ssh/tynet.us
 .ssh/authorized_keys
 .ssh/known_hosts
+.ssh/known_hosts.old
+.ssh/1Password/
+.ssh/config.d/local
+.ssh/snowflake
+.ssh/agent/
 .ssh/.bak
 .anyenv
 Library
