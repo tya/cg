@@ -17,3 +17,8 @@ if [[ ! -d "$HOME/.tynet-omz" ]]; then
 fi
 
 source "$HOME/.tynet-omz/init.zsh"
+
+# Machine-specific config (untracked): per-host PATH, SDKs, tool installers.
+if [[ -r "$HOME/.zshrc.local" ]]; then
+  source "$HOME/.zshrc.local"
+fi
